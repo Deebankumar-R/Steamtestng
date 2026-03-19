@@ -1,0 +1,37 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Steam Automation Suite" parallel="false">
+
+    <test name="Steam Test Execution">
+
+        <classes>
+
+            <!-- Home Tests -->
+            <class name="org.seleniumtestng.test.HomeTests"/>
+
+            <!-- Search Tests -->
+            <class name="org.seleniumtestng.test.SearchTests"/>
+
+            <!-- Login Tests -->
+            <class name="org.seleniumtestng.test.LoginTests"/>
+
+            <!-- Cart Tests -->
+            <class name="org.seleniumtestng.test.CartTests"/>
+
+            <!-- Payment Tests -->
+            <class name="org.seleniumtestng.test.PaymentTests"/>
+
+            <!-- Wishlist Tests -->
+            <class name="org.seleniumtestng.test.WishlistTests"/>
+
+            <!-- Filter & Sorting Tests -->
+            <class name="org.seleniumtestng.test.FilterSortingTests"/>
+
+            <!-- UI Tests -->
+            <class name="org.seleniumtestng.test.UITests"/>
+
+        </classes>
+
+    </test>
+
+</suite>
