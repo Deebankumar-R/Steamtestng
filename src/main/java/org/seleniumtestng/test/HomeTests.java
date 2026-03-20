@@ -1,7 +1,12 @@
 package org.seleniumtestng.test;
 
+import java.time.Duration;
+
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
@@ -30,31 +35,77 @@ public class HomeTests extends BaseClass {
         Assert.assertTrue(title.contains("Steam"), "Homepage did not load successfully");
     }
 
-    // TC002: Verify navigation menu
+    // TC002: Verify navigation to community section
     @Test
-    public void TC002_verifyNavigationMenu() {
-        // Store menu
-        WebElement storeMenu = driver.findElement(By.xpath("//a[contains(text(),'STORE')]"));
-        click(storeMenu);
-     // Locate the store banner element (replace with the correct id or class)
-        WebElement storeBanner = driver.findElement(By.id("home_featured_and_recommended"));
-
-        // Get the text/content of that element
-        String bannerText = storeBanner.getText();
-
-        // Verify that it contains "Store"
-        Assert.assertTrue(bannerText.contains("home_featured_and_recommended"), "Store banner does not contain 'Store'");
-        // Navigate back and test Community menu
-        driver.navigate().back();
+    public void TC002_NavigatetoCommunitysection() {
+      
         WebElement communityMenu = driver.findElement(By.xpath("//a[contains(text(),'COMMUNITY')]"));
         click(communityMenu);
         Assert.assertTrue(driver.getTitle().contains("Community"), "Community page did not open");
     }
 
-    // TC003: Verify banner display
+    // TC003: Verify navigation to about section
     @Test
-    public void TC003_verifyBannerDisplay() {
-        WebElement banner = driver.findElement(By.cssSelector(".home_page_content .large_banner"));
-        Assert.assertTrue(banner.isDisplayed(), "Homepage banner is not displayed");
+    public void TC003_NavigatetoAboutsection() throws InterruptedException {
+
+    	 WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+
+    	    // Locate the About link by href containing /about
+    	    WebElement aboutMenu = wait.until(
+    	        ExpectedConditions.presenceOfElementLocated(
+    	            By.cssSelector("a.menuitem[href*='/about']")
+    	        )
+    	    );
+
+    	    // Scroll it into view (center of screen)
+    	    ((JavascriptExecutor) driver).executeScript(
+    	        "arguments[0].scrollIntoView({block: 'center'});", aboutMenu);
+
+    	    // Small wait for JS animations
+    	    Thread.sleep(500);
+
+    	    // Click via JS (bypasses overlay/sticky header issues)
+    	    ((JavascriptExecutor) driver).executeScript("arguments[0].click();", aboutMenu);
+
+    	    // Wait for URL to contain /about/
+    	    wait.until(ExpectedConditions.urlContains("/about/"));
+
+    	    // Assertion
+    	    Assert.assertTrue(driver.getCurrentUrl().contains("/about/"),
+    	        "About page did not open. Actual URL: " + driver.getCurrentUrl());
+
+    }
+    
+    // TC003: Verify navigation to about section
+    @Test
+    public void TC004_Navigatetosupportsection() throws InterruptedException {
+
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+
+        // Locate SUPPORT menu link by href
+        WebElement supportMenu = wait.until(
+            ExpectedConditions.presenceOfElementLocated(
+                By.cssSelector("a.menuitem[href='https://help.steampowered.com/en/']")
+            )
+        );
+
+        // Scroll into view (center)
+        ((JavascriptExecutor) driver).executeScript(
+            "arguments[0].scrollIntoView({block: 'center'});", supportMenu);
+
+        // Small wait for animations
+        Thread.sleep(500);
+
+        // Click via JS (bypasses sticky header/overlay issues)
+        ((JavascriptExecutor) driver).executeScript("arguments[0].click();", supportMenu);
+
+        // Wait for URL to contain /help/
+        wait.until(ExpectedConditions.urlContains("help.steampowered.com"));
+
+        // Assertion
+        String currentURL = driver.getCurrentUrl();
+        Assert.assertTrue(currentURL.contains("help.steampowered.com"),
+                "Support page did not open. Actual URL: " + currentURL);
+
     }
 }

@@ -22,7 +22,7 @@ public class SearchTests extends BaseClass {
 
     // TC004: Search valid game
     @Test
-    public void TC004_searchValidGame() {
+    public void TC007_searchValidGame() {
 
         WebElement searchBox = driver.findElement(By.xpath("//input[@role='combobox']"));
         sendKeys(searchBox, "Counter-Strike 2");
@@ -61,4 +61,17 @@ public class SearchTests extends BaseClass {
         WebElement resultsContainer = driver.findElement(By.cssSelector(".search_results"));
         Assert.assertTrue(resultsContainer.isDisplayed(), "System failed to handle special characters");
     }
+    @Test
+    public void TC008_search() {
+
+        WebElement searchBox = driver.findElement(By.xpath("//input[@role='combobox']"));
+        sendKeys(searchBox, "");
+
+        WebElement searchBtn = driver.findElement(By.xpath("//button[@type='submit']"));
+        click(searchBtn);
+
+        WebElement resultsContainer = driver.findElement(By.cssSelector(".search_results"));
+        Assert.assertTrue(resultsContainer.isDisplayed(), "System failed to handle empty characters");
+    }
+    
 }

@@ -3,14 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="org.seleniumtestng.test.UITests">
+      <class name="org.seleniumtestng.test.FilterSortingTests">
         <methods>
-          <include name="TC025_verifyButtonAlignment"/>
-          <include name="setUp"/>
-          <include name="TC026_verifyFontConsistency"/>
+          <include name="TC029_verifyDownloadableContentFilter"/>
           <include name="tearDown"/>
+          <include name="setUp"/>
         </methods>
-      </class> <!-- org.seleniumtestng.test.UITests -->
+      </class> <!-- org.seleniumtestng.test.FilterSortingTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

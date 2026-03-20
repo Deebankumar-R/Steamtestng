@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Default_suite" class="navigator-link">
-              <span class="suite-name border-passed">Default suite</span>
+              <span class="suite-name border-failed">Default suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\deeba\AppData\Local\Temp\testng-eclipse-810359963\testng-customsuite.xml</span>
+                    <span>C:\Users\deeba\AppData\Local\Temp\testng-eclipse--1199689158\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">3 methods,   3 passed</span>
+                    <span class="method-stats">8 methods, 1 failed,   7 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Default_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.FilterSortingTests" class="method navigator-link" hash-for-method="TC029_verifyDownloadableContentFilter">TC029_verifyDownloadableContentFilter</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Default_suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,17 +117,37 @@
                     <div class="method-list-content passed suite-Default_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.SearchTests" class="method navigator-link" hash-for-method="TC004_searchValidGame">TC004_searchValidGame</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.FilterSortingTests" class="method navigator-link" hash-for-method="TC022_filterByPrice">TC022_filterByPrice</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.SearchTests" class="method navigator-link" hash-for-method="TC005_searchInvalidGame">TC005_searchInvalidGame</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.FilterSortingTests" class="method navigator-link" hash-for-method="TC023_filterByGenre">TC023_filterByGenre</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.SearchTests" class="method navigator-link" hash-for-method="TC006_searchSpecialCharacters">TC006_searchSpecialCharacters</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.FilterSortingTests" class="method navigator-link" hash-for-method="TC024_sortByUserreviews">TC024_sortByUserreviews</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.FilterSortingTests" class="method navigator-link" hash-for-method="TC025_sortByReleaseDate">TC025_sortByReleaseDate</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.FilterSortingTests" class="method navigator-link" hash-for-method="TC026_sortByHighestPrice">TC026_sortByHighestPrice</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.FilterSortingTests" class="method navigator-link" hash-for-method="TC027_filterByOS">TC027_filterByOS</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="org.seleniumtestng.test.FilterSortingTests" class="method navigator-link" hash-for-method="TC028_filterByLanguage">TC028_filterByLanguage</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Default_suite -->
@@ -128,31 +162,125 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Default_suite" class="panel Default_suite">
-          <div class="suite-Default_suite-class-passed">
+          <div class="suite-Default_suite-class-failed">
             <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">org.seleniumtestng.test.SearchTests</span>
+              <img src="failed.png"/>
+              <span class="class-name">org.seleniumtestng.test.FilterSortingTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="TC004_searchValidGame">
-                  </a> <!-- TC004_searchValidGame -->
-                  <span class="method-name">TC004_searchValidGame</span>
+                  <a name="TC029_verifyDownloadableContentFilter">
+                  </a> <!-- TC029_verifyDownloadableContentFilter -->
+                  <span class="method-name">TC029_verifyDownloadableContentFilter</span>
+                  <div class="stack-trace">org.openqa.selenium.JavascriptException: javascript error: this.each is not a function
+  (Session info: chrome=146.0.7680.153)
+Build info: version: &apos;4.41.0&apos;, revision: &apos;9fc754f&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5ca15c101f60cc970f35d106689a89db, isElementDisplayed {id=f.B9D157D0BE05D4913D6CA5C3F3C5210A.d.DD6F55E07AD77F8E792592E364D13568.e.554}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.153, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\deeba\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50230}, goog:processID: 20036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50230/devtoo..., se:cdpVersion: 146.0.7680.153, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (5ca15c101f60cc970f35d106689a89db)] -&gt; xpath: //span[@data-loc=&apos;Downloadable Content&apos; and @role=&apos;button&apos;]]
+Session ID: 5ca15c101f60cc970f35d106689a89db
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:365)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:222)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:215)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:209)
+	at org.seleniumtestng.test.FilterSortingTests.TC029_verifyDownloadableContentFilter(FilterSortingTests.java:231)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">org.seleniumtestng.test.FilterSortingTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC022_filterByPrice">
+                  </a> <!-- TC022_filterByPrice -->
+                  <span class="method-name">TC022_filterByPrice</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="TC005_searchInvalidGame">
-                  </a> <!-- TC005_searchInvalidGame -->
-                  <span class="method-name">TC005_searchInvalidGame</span>
+                  <a name="TC023_filterByGenre">
+                  </a> <!-- TC023_filterByGenre -->
+                  <span class="method-name">TC023_filterByGenre</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="TC006_searchSpecialCharacters">
-                  </a> <!-- TC006_searchSpecialCharacters -->
-                  <span class="method-name">TC006_searchSpecialCharacters</span>
+                  <a name="TC024_sortByUserreviews">
+                  </a> <!-- TC024_sortByUserreviews -->
+                  <span class="method-name">TC024_sortByUserreviews</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC025_sortByReleaseDate">
+                  </a> <!-- TC025_sortByReleaseDate -->
+                  <span class="method-name">TC025_sortByReleaseDate</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC026_sortByHighestPrice">
+                  </a> <!-- TC026_sortByHighestPrice -->
+                  <span class="method-name">TC026_sortByHighestPrice</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC027_filterByOS">
+                  </a> <!-- TC027_filterByOS -->
+                  <span class="method-name">TC027_filterByOS</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC028_filterByLanguage">
+                  </a> <!-- TC028_filterByLanguage -->
+                  <span class="method-name">TC028_filterByLanguage</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -160,7 +288,7 @@
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\deeba\AppData\Local\Temp\testng-eclipse-810359963\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\deeba\AppData\Local\Temp\testng-eclipse--1199689158\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -169,7 +297,7 @@
 &lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;org.seleniumtestng.test.SearchTests&quot;/&gt;
+      &lt;class name=&quot;org.seleniumtestng.test.FilterSortingTests&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Default test --&gt;
 &lt;/suite&gt; &lt;!-- Default suite --&gt;
@@ -209,24 +337,44 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(3);
+data.addRows(8);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'TC006_searchSpecialCharacters')
-data.setCell(0, 2, 'org.seleniumtestng.test.SearchTests')
-data.setCell(0, 3, 21441);
+data.setCell(0, 1, 'TC022_filterByPrice')
+data.setCell(0, 2, 'org.seleniumtestng.test.FilterSortingTests')
+data.setCell(0, 3, 10511);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'TC004_searchValidGame')
-data.setCell(1, 2, 'org.seleniumtestng.test.SearchTests')
-data.setCell(1, 3, 2722);
+data.setCell(1, 1, 'TC026_sortByHighestPrice')
+data.setCell(1, 2, 'org.seleniumtestng.test.FilterSortingTests')
+data.setCell(1, 3, 10427);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'TC005_searchInvalidGame')
-data.setCell(2, 2, 'org.seleniumtestng.test.SearchTests')
-data.setCell(2, 3, 2614);
+data.setCell(2, 1, 'TC029_verifyDownloadableContentFilter')
+data.setCell(2, 2, 'org.seleniumtestng.test.FilterSortingTests')
+data.setCell(2, 3, 1360);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'TC025_sortByReleaseDate')
+data.setCell(3, 2, 'org.seleniumtestng.test.FilterSortingTests')
+data.setCell(3, 3, 553);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'TC024_sortByUserreviews')
+data.setCell(4, 2, 'org.seleniumtestng.test.FilterSortingTests')
+data.setCell(4, 3, 228);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'TC023_filterByGenre')
+data.setCell(5, 2, 'org.seleniumtestng.test.FilterSortingTests')
+data.setCell(5, 3, 225);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'TC027_filterByOS')
+data.setCell(6, 2, 'org.seleniumtestng.test.FilterSortingTests')
+data.setCell(6, 3, 106);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'TC028_filterByLanguage')
+data.setCell(7, 2, 'org.seleniumtestng.test.FilterSortingTests')
+data.setCell(7, 3, 99);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 26 seconds</span>
+              <span class="suite-total-time">Total running time: 23 seconds</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -252,42 +400,104 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">org.seleniumtestng.test.SearchTests</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">org.seleniumtestng.test.FilterSortingTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">TC004_searchValidGame</span>
-                <span class="method-start">10153 ms</span>
+                <span class="method-name">TC022_filterByPrice</span>
+                <span class="method-start">9618 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">12880 ms</span>
+                <span class="method-start">20133 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">13179 ms</span>
+                <span class="method-start">20470 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">TC005_searchInvalidGame</span>
-                <span class="method-start">31428 ms</span>
+                <span class="method-name">TC023_filterByGenre</span>
+                <span class="method-start">25873 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">34047 ms</span>
+                <span class="method-start">26101 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">35148 ms</span>
+                <span class="method-start">26350 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">TC006_searchSpecialCharacters</span>
-                <span class="method-start">38067 ms</span>
+                <span class="method-name">TC024_sortByUserreviews</span>
+                <span class="method-start">35916 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">59512 ms</span>
+                <span class="method-start">36146 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">36380 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC025_sortByReleaseDate</span>
+                <span class="method-start">90005 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">90561 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">90922 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC026_sortByHighestPrice</span>
+                <span class="method-start">97640 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">108069 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">108395 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC027_filterByOS</span>
+                <span class="method-start">118227 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">118334 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">118607 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC028_filterByLanguage</span>
+                <span class="method-start">125127 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">125228 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">125479 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">TC029_verifyDownloadableContentFilter</span>
+                <span class="method-start">132298 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">133662 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

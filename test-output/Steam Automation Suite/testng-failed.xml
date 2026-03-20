@@ -3,76 +3,14 @@
 <suite name="Failed suite [Steam Automation Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Steam Test Execution(failed)">
     <classes>
-      <class name="org.seleniumtestng.test.FilterSortingTests">
-        <methods>
-          <include name="TC022_filterByGenre"/>
-          <include name="TC023_sortByPopularity"/>
-          <include name="TC021_filterByPrice"/>
-          <include name="TC024_sortByReleaseDate"/>
-          <include name="tearDown"/>
-          <include name="setUp"/>
-        </methods>
-      </class> <!-- org.seleniumtestng.test.FilterSortingTests -->
-      <class name="org.seleniumtestng.test.WishlistTests">
-        <methods>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-          <include name="TC020_removeFromWishlist"/>
-          <include name="TC019_addToWishlist"/>
-        </methods>
-      </class> <!-- org.seleniumtestng.test.WishlistTests -->
-      <class name="org.seleniumtestng.test.PaymentTests">
-        <methods>
-          <include name="TC017_selectPaymentMethod"/>
-          <include name="setUp"/>
-          <include name="TC016_openPaymentPage"/>
-          <include name="TC018_cancelPayment"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- org.seleniumtestng.test.PaymentTests -->
-      <class name="org.seleniumtestng.test.CartTests">
-        <methods>
-          <include name="TC014_removeItemFromCart"/>
-          <include name="TC015_addMultipleItemsToCart"/>
-          <include name="tearDown"/>
-          <include name="setUp"/>
-          <include name="TC013_verifyCartIconUpdate"/>
-        </methods>
-      </class> <!-- org.seleniumtestng.test.CartTests -->
       <class name="org.seleniumtestng.test.SearchTests">
         <methods>
           <include name="TC005_searchInvalidGame"/>
           <include name="setUp"/>
-          <include name="TC006_searchSpecialCharacters"/>
           <include name="tearDown"/>
-          <include name="TC004_searchValidGame"/>
+          <include name="TC006_searchSpecialCharacters"/>
         </methods>
       </class> <!-- org.seleniumtestng.test.SearchTests -->
-      <class name="org.seleniumtestng.test.HomeTests">
-        <methods>
-          <include name="tearDown"/>
-          <include name="setUp"/>
-          <include name="TC003_verifyBannerDisplay"/>
-          <include name="TC002_verifyNavigationMenu"/>
-        </methods>
-      </class> <!-- org.seleniumtestng.test.HomeTests -->
-      <class name="org.seleniumtestng.test.UITests">
-        <methods>
-          <include name="TC025_verifyButtonAlignment"/>
-          <include name="setUp"/>
-          <include name="TC026_verifyFontConsistency"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- org.seleniumtestng.test.UITests -->
-      <class name="org.seleniumtestng.test.LoginTests">
-        <methods>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-          <include name="TC010_loginValid"/>
-          <include name="TC012_loginEmptyFields"/>
-          <include name="TC011_loginInvalidPassword"/>
-        </methods>
-      </class> <!-- org.seleniumtestng.test.LoginTests -->
     </classes>
   </test> <!-- Steam Test Execution(failed) -->
 </suite> <!-- Failed suite [Steam Automation Suite] -->

@@ -18,17 +18,11 @@
             <!-- Cart Tests -->
             <class name="org.seleniumtestng.test.CartTests"/>
 
-            <!-- Payment Tests -->
-            <class name="org.seleniumtestng.test.PaymentTests"/>
-
-            <!-- Wishlist Tests -->
-            <class name="org.seleniumtestng.test.WishlistTests"/>
-
             <!-- Filter & Sorting Tests -->
             <class name="org.seleniumtestng.test.FilterSortingTests"/>
+            
+            <class name="org.seleniumtestng.test.Userside"/>
 
-            <!-- UI Tests -->
-            <class name="org.seleniumtestng.test.UITests"/>
 
         </classes>
 

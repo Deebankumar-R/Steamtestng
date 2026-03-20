@@ -28,7 +28,7 @@ public class LoginTests extends BaseClass {
     }
 
     // TC010: Login with valid credentials
-@Test(priority = 3)
+@Test(priority = 4)
     public void TC010_loginValid() {
 
         WebElement username = driver.findElement(By.xpath("(//input[contains(@class,'_2GBWeup5cttgbTw8FM3tfx')])[1]"));
@@ -100,5 +100,27 @@ public class LoginTests extends BaseClass {
     	    // Check page URL did not change
     	    String afterUrl = driver.getCurrentUrl();
     	    Assert.assertEquals(afterUrl, initialUrl, "Login should not succeed with empty fields");
+    }
+    
+    @Test(priority = 3)
+    public void TC009_loginemptyPassword() {
+    	 String initialUrl = driver.getCurrentUrl();
+        WebElement username = driver.findElement(By.xpath("(//input[contains(@class,'_2GBWeup5cttgbTw8FM3tfx')])[1]"));
+        WebElement password = driver.findElement(By.xpath("(//input[contains(@class,'_2GBWeup5cttgbTw8FM3tfx')])[2]"));
+
+        sendKeys(username, "cyphertest3");
+        sendKeys(password, "");
+
+        WebElement loginBtn = driver.findElement(By.xpath("//button[contains(text(),'Sign in')]"));
+        click(loginBtn);
+
+        // Error message validation
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        
+        // Check page URL did not change
+	    String afterUrl = driver.getCurrentUrl();
+	    Assert.assertEquals(afterUrl, initialUrl, "Login should not succeed with empty fields");
+
+       
     }
 }
