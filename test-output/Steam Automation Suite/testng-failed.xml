@@ -3,14 +3,23 @@
 <suite name="Failed suite [Steam Automation Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Steam Test Execution(failed)">
     <classes>
-      <class name="org.seleniumtestng.test.SearchTests">
+      <class name="org.seleniumtestng.test.Userside">
         <methods>
-          <include name="TC005_searchInvalidGame"/>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-          <include name="TC006_searchSpecialCharacters"/>
+          <include name="tearDownSuite"/>
+          <include name="TC020_removeFromWishlist"/>
+          <include name="TC019_addToWishlist"/>
+          <include name="setUpSuite"/>
         </methods>
-      </class> <!-- org.seleniumtestng.test.SearchTests -->
+      </class> <!-- org.seleniumtestng.test.Userside -->
+      <class name="org.seleniumtestng.test.HomeTests">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="TC002_NavigatetoCommunitysection"/>
+          <include name="TC004_Navigatetosupportsection"/>
+          <include name="TC003_NavigatetoAboutsection"/>
+        </methods>
+      </class> <!-- org.seleniumtestng.test.HomeTests -->
     </classes>
   </test> <!-- Steam Test Execution(failed) -->
 </suite> <!-- Failed suite [Steam Automation Suite] -->
